@@ -1,0 +1,32 @@
+{
+  "name": "PX//DECK — Offline ASCII MP3 Player",
+  "short_name": "PX//DECK",
+  "description": "Offline-first pocket ASCII pixel MP3 player with screen-off playback and local library storage.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#13110E",
+  "theme_color": "#13110E",
+  "categories": ["music", "audio", "utilities"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
